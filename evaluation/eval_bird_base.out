@@ -1,0 +1,75 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+2026-06-17 04:00:49.216 | INFO     | __main__:main:124 - Loaded 500 questions
+2026-06-17 04:00:49.216 | INFO     | __main__:main:125 - Targeting vLLM at http://localhost:3000/v1 with model '/home2/nafis/model/Qwen3.5-0.8B/'
+Jun 17, 2026 4:00:49 AM org.apache.lucene.store.MemorySegmentIndexInputProvider <init>
+INFO: Using MemorySegmentIndexInput with Java 21; to disable start with -Dorg.apache.lucene.store.MMapDirectory.enableMemorySegments=false
+2026-06-17 04:01:24.722 | INFO     | __main__:main:284 -   10/500  acc=0.0%  correct=0 wrong=3  ETA=29.0min
+2026-06-17 04:02:08.209 | INFO     | __main__:main:284 -   20/500  acc=20.0%  correct=4 wrong=7  ETA=31.6min
+2026-06-17 04:02:33.086 | INFO     | __main__:main:284 -   30/500  acc=16.7%  correct=5 wrong=10  ETA=27.1min
+2026-06-17 04:02:54.594 | INFO     | __main__:main:284 -   40/500  acc=20.0%  correct=8 wrong=11  ETA=24.0min
+2026-06-17 04:03:13.343 | INFO     | __main__:main:284 -   50/500  acc=24.0%  correct=12 wrong=13  ETA=21.6min
+2026-06-17 04:03:32.167 | INFO     | __main__:main:284 -   60/500  acc=26.7%  correct=16 wrong=14  ETA=19.9min
+2026-06-17 04:04:05.400 | INFO     | __main__:main:284 -   70/500  acc=30.0%  correct=21 wrong=15  ETA=20.1min
+2026-06-17 04:04:32.804 | INFO     | __main__:main:284 -   80/500  acc=28.7%  correct=23 wrong=16  ETA=19.6min
+2026-06-17 04:04:52.966 | INFO     | __main__:main:284 -   90/500  acc=30.0%  correct=27 wrong=18  ETA=18.5min
+2026-06-17 04:05:22.038 | INFO     | __main__:main:284 -   100/500  acc=27.0%  correct=27 wrong=21  ETA=18.2min
+2026-06-17 04:05:43.504 | INFO     | __main__:main:284 -   110/500  acc=28.2%  correct=31 wrong=23  ETA=17.4min
+2026-06-17 04:06:07.737 | INFO     | __main__:main:284 -   120/500  acc=25.8%  correct=31 wrong=25  ETA=16.8min
+2026-06-17 04:07:07.078 | INFO     | __main__:main:284 -   130/500  acc=24.6%  correct=32 wrong=28  ETA=17.9min
+2026-06-17 04:10:51.048 | INFO     | __main__:main:284 -   140/500  acc=25.0%  correct=35 wrong=29  ETA=25.8min
+2026-06-17 04:14:55.087 | INFO     | __main__:main:284 -   150/500  acc=25.3%  correct=38 wrong=34  ETA=32.9min
+2026-06-17 04:18:56.870 | INFO     | __main__:main:284 -   160/500  acc=26.2%  correct=42 wrong=36  ETA=38.5min
+2026-06-17 04:22:40.473 | INFO     | __main__:main:284 -   170/500  acc=26.5%  correct=45 wrong=40  ETA=42.4min
+2026-06-17 04:26:40.419 | INFO     | __main__:main:284 -   180/500  acc=26.7%  correct=48 wrong=45  ETA=46.0min
+2026-06-17 04:27:03.489 | INFO     | __main__:main:284 -   190/500  acc=25.8%  correct=49 wrong=49  ETA=42.8min
+2026-06-17 04:27:28.841 | INFO     | __main__:main:284 -   200/500  acc=25.5%  correct=51 wrong=53  ETA=40.0min
+2026-06-17 04:27:54.802 | INFO     | __main__:main:284 -   210/500  acc=24.8%  correct=52 wrong=56  ETA=37.4min
+2026-06-17 04:28:21.006 | INFO     | __main__:main:284 -   220/500  acc=24.5%  correct=54 wrong=57  ETA=35.0min
+2026-06-17 04:28:48.030 | INFO     | __main__:main:284 -   230/500  acc=24.3%  correct=56 wrong=58  ETA=32.8min
+2026-06-17 04:29:18.518 | INFO     | __main__:main:284 -   240/500  acc=24.2%  correct=58 wrong=61  ETA=30.9min
+2026-06-17 04:29:47.319 | INFO     | __main__:main:284 -   250/500  acc=23.2%  correct=58 wrong=63  ETA=29.0min
+2026-06-17 04:30:07.797 | INFO     | __main__:main:284 -   260/500  acc=23.1%  correct=60 wrong=64  ETA=27.1min
+2026-06-17 04:30:30.442 | INFO     | __main__:main:284 -   270/500  acc=23.7%  correct=64 wrong=66  ETA=25.3min
+2026-06-17 04:30:50.407 | INFO     | __main__:main:284 -   280/500  acc=23.6%  correct=66 wrong=68  ETA=23.6min
+2026-06-17 04:31:10.059 | INFO     | __main__:main:284 -   290/500  acc=23.1%  correct=67 wrong=72  ETA=22.0min
+2026-06-17 04:31:32.839 | INFO     | __main__:main:284 -   300/500  acc=23.3%  correct=70 wrong=76  ETA=20.5min
+2026-06-17 04:33:25.625 | INFO     | __main__:main:284 -   310/500  acc=24.8%  correct=77 wrong=78  ETA=20.0min
+2026-06-17 04:34:53.398 | INFO     | __main__:main:284 -   320/500  acc=25.0%  correct=80 wrong=83  ETA=19.2min
+2026-06-17 04:37:01.433 | INFO     | __main__:main:284 -   330/500  acc=24.5%  correct=81 wrong=85  ETA=18.7min
+2026-06-17 04:38:59.543 | INFO     | __main__:main:284 -   340/500  acc=24.1%  correct=82 wrong=88  ETA=18.0min
+2026-06-17 04:41:27.719 | INFO     | __main__:main:284 -   350/500  acc=24.4%  correct=85 wrong=91  ETA=17.4min
+2026-06-17 04:45:09.300 | INFO     | __main__:main:284 -   360/500  acc=24.5%  correct=88 wrong=94  ETA=17.2min
+2026-06-17 04:48:32.968 | INFO     | __main__:main:284 -   370/500  acc=24.4%  correct=90 wrong=99  ETA=16.8min
+2026-06-17 04:51:44.737 | INFO     | __main__:main:284 -   380/500  acc=24.3%  correct=92 wrong=104  ETA=16.1min
+2026-06-17 04:54:33.330 | INFO     | __main__:main:284 -   390/500  acc=24.4%  correct=95 wrong=106  ETA=15.2min
+2026-06-17 04:57:39.344 | INFO     | __main__:main:284 -   400/500  acc=24.4%  correct=97 wrong=109  ETA=14.2min
+2026-06-17 04:57:57.803 | INFO     | __main__:main:284 -   410/500  acc=24.5%  correct=100 wrong=113  ETA=12.5min
+2026-06-17 04:58:19.825 | INFO     | __main__:main:284 -   420/500  acc=24.4%  correct=102 wrong=119  ETA=11.0min
+2026-06-17 04:58:39.157 | INFO     | __main__:main:284 -   430/500  acc=24.1%  correct=103 wrong=125  ETA=9.4min
+2026-06-17 04:59:00.883 | INFO     | __main__:main:284 -   440/500  acc=23.7%  correct=104 wrong=128  ETA=7.9min
+2026-06-17 04:59:38.209 | INFO     | __main__:main:284 -   450/500  acc=23.2%  correct=104 wrong=129  ETA=6.5min
+2026-06-17 05:00:12.595 | INFO     | __main__:main:284 -   460/500  acc=22.7%  correct=104 wrong=134  ETA=5.2min
+2026-06-17 05:00:59.862 | INFO     | __main__:main:284 -   470/500  acc=22.2%  correct=104 wrong=136  ETA=3.8min
+2026-06-17 05:01:28.621 | INFO     | __main__:main:284 -   480/500  acc=22.0%  correct=105 wrong=142  ETA=2.5min
+2026-06-17 05:02:06.779 | INFO     | __main__:main:284 -   490/500  acc=21.7%  correct=106 wrong=147  ETA=1.3min
+2026-06-17 05:02:40.290 | INFO     | __main__:main:284 -   500/500  acc=21.3%  correct=106 wrong=152  ETA=0.0min
+2026-06-17 05:02:40.291 | INFO     | __main__:main:291 - 
+=============================================
+2026-06-17 05:02:40.291 | INFO     | __main__:main:292 -   BIRD-SQLITE RESULTS (vLLM API)
+2026-06-17 05:02:40.291 | INFO     | __main__:main:293 - =============================================
+2026-06-17 05:02:40.291 | INFO     | __main__:main:294 -   Total questions  : 500
+2026-06-17 05:02:40.292 | INFO     | __main__:main:295 -   Eligible (exec)  : 498
+2026-06-17 05:02:40.292 | INFO     | __main__:main:296 -   CORRECT          : 106 (21.3%)
+2026-06-17 05:02:40.292 | INFO     | __main__:main:297 -   WRONG            : 152
+2026-06-17 05:02:40.292 | INFO     | __main__:main:298 -   EXEC ERROR       : 240
+2026-06-17 05:02:40.293 | INFO     | __main__:main:299 -   API/PROMPT ERROR : 0
+2026-06-17 05:02:40.293 | INFO     | __main__:main:300 -   GOLD ERROR       : 2
+2026-06-17 05:02:40.293 | INFO     | __main__:main:301 -   NO DB            : 0
+2026-06-17 05:02:40.293 | INFO     | __main__:main:302 - =============================================
+2026-06-17 05:02:40.294 | INFO     | __main__:main:303 -   By difficulty:
+2026-06-17 05:02:40.294 | INFO     | __main__:main:307 -     simple      :  51/148 (34.5%)
+2026-06-17 05:02:40.294 | INFO     | __main__:main:307 -     moderate    :  47/250 (18.8%)
+2026-06-17 05:02:40.294 | INFO     | __main__:main:307 -     challenging :   8/102 (7.8%)
+2026-06-17 05:02:40.295 | INFO     | __main__:main:308 - =============================================
+2026-06-17 05:02:40.296 | INFO     | __main__:main:309 -   Elapsed : 61.9 min
+2026-06-17 05:02:40.296 | INFO     | __main__:main:310 -   Output  : /mnt/d/code/text2sql/eval/bird_vllm_qwen3_base_results_index.jsonl
